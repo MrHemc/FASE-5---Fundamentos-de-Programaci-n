@@ -17,3 +17,24 @@ def clasificar_compromiso(duracion, clics):
 
     else:
         return "Medio"
+def generar_informe(matriz):
+
+    print("\n===== INFORME DE COMPROMISO DE CLIENTES =====")
+    print("---------------------------------------------")
+    print("ID del cliente\tNivel de compromiso")
+    print("---------------------------------------------")
+
+    for sesion in matriz:
+
+        id_cliente = sesion[0]
+        duracion = sesion[1]
+        clics = sesion[2]
+
+        nivel = clasificar_compromiso(duracion, clics)
+
+        print(f"{id_cliente}\t\t{nivel}")
+
+    print("---------------------------------------------")
+
+
+generar_informe(sesiones)
