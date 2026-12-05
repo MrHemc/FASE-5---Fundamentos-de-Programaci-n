@@ -1,6 +1,4 @@
 
-# Problema 1: Evaluación del compromiso de sesiones de clientes
-
 sesiones = [
     [101, 220, 12],
     [102, 45, 2],
